@@ -1,0 +1,22 @@
+/* ==========================================================================
+   Status Bar Strip for Home Screen Web Apps (PWA / Standalone Mode)
+   Matches Vesper's #sbar convention so Gallery & Voice Recorder can keep the
+   system status bar seamlessly blended with the active One UI 9 screen.
+
+   Put <div id="sbar" aria-hidden="true"></div> as the first element in <body>
+   and link this stylesheet. Both modules update --sbar and <meta name="theme-color">
+   as screens change, and restore them on exit() / close().
+   ========================================================================== */
+
+#sbar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 16px;
+  z-index: 2147483647;
+  pointer-events: none;
+  background: var(--sbar, #000000);
+  -webkit-mask-image: linear-gradient(transparent, transparent);
+  mask-image: linear-gradient(transparent, transparent);
+}

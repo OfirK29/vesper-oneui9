@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samsung One UI 9 — Gallery &amp; Voice Recorder Template</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="studio.css" />
+</head>
+<body>
+  <main class="studio-shell">
+    <!-- Top Floating Showcase Bar -->
+    <header class="studio-toolbar">
+      <div class="studio-brand">
+        <span class="studio-dot"></span>
+        <div>
+          <strong>One UI 9 Template</strong>
+          <span>Gallery &amp; Voice Recorder</span>
+        </div>
+      </div>
+
+      <div class="studio-seg" role="tablist" aria-label="View mode">
+        <button class="studio-seg-btn is-active" data-view-mode="split">Side-by-Side</button>
+        <button class="studio-seg-btn" data-view-mode="gallery">Gallery</button>
+        <button class="studio-seg-btn" data-view-mode="recorder">Voice Recorder</button>
+      </div>
+
+      <div class="studio-right">
+        <div class="studio-seg" role="group" aria-label="Phone theme">
+          <button class="studio-seg-btn is-active" data-phone-theme="dark">Dark</button>
+          <button class="studio-seg-btn" data-phone-theme="light">Light</button>
+        </div>
+        <button class="studio-pill-btn is-active" id="toggleEditorBtn">Edit Everything</button>
+        <a class="studio-link" href="gallery/demo.html" target="_blank" rel="noopener">Gallery PWA ↗</a>
+        <a class="studio-link" href="recorder/demo.html" target="_blank" rel="noopener">Recorder PWA ↗</a>
+      </div>
+    </header>
+
+    <!-- Live Phones + Everything-Editable Studio -->
+    <div class="studio-workspace">
+      <section class="devices-stage">
+        <!-- Samsung Gallery (One UI 9) -->
+        <div class="device-col" id="colGallery">
+          <div class="device-caption">Samsung Gallery (One UI 9)</div>
+          <div class="galaxy-frame">
+            <div class="galaxy-viewport">
+              <div class="galaxy-status-bar">
+                <span class="status-clock">02:33</span>
+                <span class="galaxy-punch-hole" aria-hidden="true"></span>
+                <div class="galaxy-status-icons">
+                  <span class="status-net">5G</span>
+                  <span class="battery-pill">89</span>
+                </div>
+              </div>
+              <div class="galaxy-mount" id="galleryMount"></div>
+              <div class="galaxy-gesture-bar" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Samsung Voice Recorder (One UI 9) -->
+        <div class="device-col" id="colRecorder">
+          <div class="device-caption">Samsung Voice Recorder (One UI 9)</div>
+          <div class="galaxy-frame">
+            <div class="galaxy-viewport">
+              <div class="galaxy-status-bar">
+                <span class="status-clock">02:33</span>
+                <span class="galaxy-punch-hole" aria-hidden="true"></span>
+                <div class="galaxy-status-icons">
+                  <span class="status-net">5G</span>
+                  <span class="battery-pill">89</span>
+                </div>
+              </div>
+              <div class="galaxy-mount" id="recorderMount"></div>
+              <div class="galaxy-gesture-bar" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Everything-Editable Studio Panel -->
+      <aside class="editor-panel" id="editorPanel" aria-label="Template editor">
+        <div class="editor-tabs">
+          <button class="editor-tab-btn is-active" data-ed-tab="recorder">Voice Recorder</button>
+          <button class="editor-tab-btn" data-ed-tab="gallery">Gallery</button>
+          <button class="editor-tab-btn" data-ed-tab="json">JSON</button>
+        </div>
+        <div class="editor-body" id="editorBody"></div>
+      </aside>
+    </div>
+
+    <input type="file" id="editorPhotoUpload" accept="image/*" multiple style="display:none" />
+    <input type="file" id="editorAudioUpload" accept="audio/*" style="display:none" />
+  </main>
+
+  <script type="module" src="studio.js"></script>
+</body>
+</html>
