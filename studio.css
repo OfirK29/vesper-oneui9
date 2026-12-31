@@ -552,12 +552,27 @@ button, input, select, textarea {
     border-radius: 0;
     margin-bottom: 0;
     padding: 8px 10px;
-    gap: 8px;
+    gap: 6px 8px;
     justify-content: center;
   }
-  .studio-brand span,
-  .studio-link {
+  .studio-brand,
+  [data-view-mode="split"] {
     display: none;
+  }
+  .studio-right {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+  }
+  .studio-pill-btn,
+  .studio-link {
+    padding: 6px 11px;
+    font-size: 12px;
+  }
+  .studio-link {
+    background: rgba(126, 168, 255, 0.16);
+    border-color: rgba(126, 168, 255, 0.42);
+    color: #eaf1ff;
   }
   .studio-workspace {
     gap: 0;
@@ -575,7 +590,7 @@ button, input, select, textarea {
   }
   .galaxy-frame {
     width: 100vw;
-    height: calc(100dvh - 56px);
+    height: calc(100dvh - 88px);
     border-radius: 0;
     padding: 0;
     box-shadow: none;
